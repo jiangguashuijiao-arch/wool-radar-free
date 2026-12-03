@@ -1,6 +1,6 @@
 # 免费奶茶咖啡雷达
 
-北京时间 2026-12-03 09:01，本次读取 93 条公开线索，发现 2 条新增候选。
+北京时间 2026-12-03 23:03，本次读取 99 条公开线索，发现 3 条新增候选。
 
 > **重要：所有活动均须以品牌官方活动页面为准；本程序不验证库存、中奖或具体门店资格。**
 > 仅自动搜集信息，不使用账号、不替你抢券、不自动下单。
@@ -11,8 +11,9 @@
 
 ## 自动发现的公开线索（都未核实能否领取）
 
-- **疑似免费/一分钱** [川渝苏浙限定，李若桃免单券来了！成都12月2日-5日奶茶免单活动 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNWHp5ZHA5VWhxWXNQLTEwX203YUZtR21RQWg1MEY1b19Da1hPQ00wSjRiaUZKU3ZmcExQWGFBZF9lN3lRdTRSU0s5ZGU?oc=5) · Google News RSS · 文章日期：2026-12-02
-- **待核实限量抢券** [济南12月1日-4日奶茶免单活动汇总 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxc1NnZWdxZUs1aVo3LUtPcUk1U1R0Q2FJNTlOVW5ZVXB5ekJlUjF6S0dlNHpPMkdxbDliUjc2MHZBV09hUkJGZVI4Nms?oc=5) · Google News RSS · 文章日期：2026-12-01
+- **疑似免费/一分钱** [李若桃免单券来了！重庆12月2日-6日奶茶免单活动汇总 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kZ092NU5DTGZqd250VDBHMmFCYVlnbXNDNWlWc3JKYUgtOEFHMTlQTFBSZGxCOXRHSGRteDFmQTBSV2FfR1lVbXBfN24?oc=5) · Google News RSS · 文章日期：2026-12-02
+- **疑似免费/一分钱** [瑞幸咖啡30000张免单券！海底捞菜品0元吃 ！长春特惠活动来啦 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mMV84YnBUeURtWDVmU3dfRGllTVkyS3AtRndaeHV4SmkwcjFhMi1IVkdiMUNXM21ud1ZkcHlPX0VmdUM2SWVKMkp0eG0?oc=5) · Google News RSS · 文章日期：2026-12-02
+- **疑似免费/一分钱** [瑞幸咖啡30000张免单券、海底捞菜品0元吃 ！武汉新一波特惠活动汇总 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oTGNKVzV6cVZueVRBcnVZZVBHVm5SbF9aZ2J4aVZxMVExbmU3dlJNZGhTcy1lU0ZkbFNTWEh3R096bm1ybTdTUlNRdnA?oc=5) · Google News RSS · 文章日期：2026-12-02
 
 ---
 数据源：线报酷许可的 JSON 列表接口与公开 Google News RSS；不访问线报详情页、不自动抢券。
