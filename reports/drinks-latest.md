@@ -1,6 +1,6 @@
 # 免费奶茶咖啡雷达
 
-北京时间 2026-12-04 19:32，本次读取 104 条公开线索，发现 1 条新增候选。
+北京时间 2026-12-05 04:51，本次读取 103 条公开线索，发现 0 条新增候选。
 
 > **重要：所有活动均须以品牌官方活动页面为准；本程序不验证库存、中奖或具体门店资格。**
 > 仅自动搜集信息，不使用账号、不替你抢券、不自动下单。
@@ -11,7 +11,7 @@
 
 ## 自动发现的公开线索（都未核实能否领取）
 
-- **待核实限量抢券** [南昌12月3日奶茶免单活动汇总 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XMnJLTzI3akw3OWxlSTVFbXF3NTJYd2pXb0V6YkkxbVlubVlRQWllVlZneDlSNGNNVTlTcm82WXhQTFFTOHFPakYyNm8?oc=5) · Google News RSS · 文章日期：2026-12-03
+暂无符合过滤条件的新线索。
 
 ---
 数据源：线报酷许可的 JSON 列表接口与公开 Google News RSS；不访问线报详情页、不自动抢券。
